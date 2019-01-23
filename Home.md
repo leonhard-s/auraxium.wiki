@@ -3,9 +3,10 @@
 Auraxium is a Python wrapper for the [Daybreak Game Company Census API](https://census.daybreakgames.com/). While its core components have been designed to work with any title using the Census API syntax, it is mainly being developed and tested with [PlanetSide 2](https://www.planetside2.com/) in mind.
 
 ## Table of contents
-[Introduction](#)
-[Introduction](#)
-[Introduction](#)
+
+* [Introduction](#introduction)
+* [Appetizers](#appetizers)
+* [Getting started](#getting-started)
 
 ## Introduction
 
@@ -17,22 +18,34 @@ The result of this quest is Auraxium, which attempts to solve this by abstractin
 
 ## Appetizers
 
-Before you read on, you might want to browse a selection of code snippets:
+Before you read on, you might want to take a look at a bit of example code to see if you like the syntax. Here is a carefully curated selection of code snippets:
 
-### Basic query
+### Basic queries
 
-The following script looks up the PlanetSide 2 faction with id 1, which happens to be the wonderful and benevolent Vanu Sovereignty.
+*These examples will work analogously for all Census API supported games.*
+
+**Example 1:** Looking up the Terran Republic in PlanetSide 2:
 
 ```py
 import auraxium
 
-print(Query('faction', namespace='ps2', faction_id='1').get())
+print(Query('faction', namespace='ps2', faction_id='3').get())
 
 ```
 
-### Advanced query
+**Example 2:** Finding a list of all "Pulsar" weapons in PlanetSide 2:
 
-This is an example for a less-basic query.
+```py
+import auraxium
+
+# Note: Weapons don't have names, only items do. Thus, we are looking for items
+query = auraxium.Query('item', namespace='ps2', name__en='*Pulsar').limit(100)
+
+for item in query.get():
+    print(item['name']['en'])
+```
+
+**Example 3:** Looking up a weapon by name and joining the weapon information:
 
 ```py
 import auraxium
@@ -49,3 +62,38 @@ join.join('weapon', on='weapon_id', to='weapon_id')
 # Print the response
 print(query.get())
 ```
+
+### Object models
+
+*This functionality is currently only supported for the `ps2` namespace.*
+
+**Example 4:** Looking up a weapon by name. This example is functionally identical to #3, just far cleaner and more intuitive:
+
+```py
+from auraxium.object_models import ps2
+
+# Note that the Weapon object created can be kept around once populated
+print(ps2.Weapon.get_by_name('^Orion', locale='en'))
+```
+
+**Example 5:** Looking up a character by name and printing the English locale name of the server that character resides on:
+
+```py
+from auraxium.object_models import ps2
+
+my_char = ps2.Character.get_by_name('Auroram')
+print(my_char.world.name.en)
+```
+
+This last example is a good showcase of the power of the object-oriented interface provided by the `object_models` submodule. `Character.world` is a property that hides the request to the `characters_world` collection.
+
+## Getting started
+
+If you are unfamiliar with the Census API or would like a refresher, check out the [Census API Primer](#). 
+
+Seasoned API users - or people who already decided that they want to use the object model system - can jump straight into the fray with your system of choice.
+
+**Note:** You don't have to pick one, they're perfectly compatible. The object model system is more intuitive and better suited for user interaction, the query object system is more flexible and has less overhead.
+
+* [Getting started: Query object system](#)
+* [Getting started: Object Model system (PlanetSide 2 only)](#)
