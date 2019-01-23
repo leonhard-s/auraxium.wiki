@@ -49,10 +49,3 @@ join.join('weapon', on='weapon_id', to='weapon_id')
 # Print the response
 print(query.get())
 ```
-
-## Getting started
-
-If you have not used the original Census API before or just want a quick refresh, you check out the the [DBG Census API primer](#). 
-
-
-
