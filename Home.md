@@ -2,12 +2,6 @@
 
 Auraxium is a Python wrapper for the [Daybreak Game Company Census API](https://census.daybreakgames.com/). While its core components have been designed to work with any title using the Census API syntax, it is mainly being developed and tested with [PlanetSide 2](https://www.planetside2.com/) in mind.
 
-## Table of contents
-
-* [Introduction](#introduction)
-* [Appetizers](#appetizers)
-* [Getting started](#getting-started)
-
 ## Introduction
 
 Auraxium was born out of frustrating attempts to write a [Discord](https://discordapp.com/) bot for my PlanetSide 2 outfit that would automate certain tasks like logging member activity or retrieving outfit-leaderboard information from outside the game.
