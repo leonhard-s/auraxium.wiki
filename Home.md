@@ -1,1 +1,5 @@
-Welcome to the auraxium wiki!
+# H1
+
+## H2
+
+### H3
