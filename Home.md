@@ -89,5 +89,5 @@ Seasoned API users - or people who already decided that they want to use the obj
 
 This is not a final decision, they're perfectly compatible. The object model system is more intuitive and better suited for user interaction, the query object system is more flexible and has less overhead.
 
-* [Getting started: Query object system](#)
-* [Getting started: Object Model system (PlanetSide 2 only)](#)
+* [~~Getting started: Query object system~~](#) (Under construction)
+* [~~Getting started: Object Model system (PlanetSide 2 only)~~](#) (Under construction)
