@@ -83,7 +83,7 @@ This last example is a good showcase of the power of the object-oriented interfa
 
 ## Getting started
 
-If you are unfamiliar with the Census API or would like a refresher, check out the [Census API Primer](#). 
+If you are unfamiliar with the Census API or would like a refresher, check out the [Census API Primer](Census-API-Primer). 
 
 Seasoned API users - or people who already decided that they want to use the object model system - can jump straight into the fray with your system of choice.
 
