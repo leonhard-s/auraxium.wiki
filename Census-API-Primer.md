@@ -111,7 +111,7 @@ The following is a list of query commands that are especially common.
 | sort            | `c:sort=field,field:-1`  | Sorts the response entries by the fields given. Appending a field name with `:-1` will sort in descending order. |
 | start           | `c:start=10`             | Skips the given number of results. When combined with `limit`, this can be useful for creating page views of large datasets. |
 
-For a more comprehensive list of query commands, along with proper examples and detailed usage instructions, visit the [Query Commands Wiki page](#).
+For a more comprehensive list of query commands, along with proper examples and detailed usage instructions, visit the [~~Query Commands Wiki page~~](#) (Under construction).
 
 ## Service IDs
 
