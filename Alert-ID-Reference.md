@@ -1,5 +1,3 @@
-*Last updated: 04-09-2020*
-
 The API does not expose which `metagame_event_id` goes with which continent. For some, like "Hossin Unstable Meltdown", this is obvious, for others it requires camping out in-game to figure out the links.
 
 The following is a list of all current alerts in the game, which continents they go with and what `metagame_event_id` they correspond to.
