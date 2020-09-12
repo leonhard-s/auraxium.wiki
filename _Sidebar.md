@@ -1,4 +1,4 @@
-### Auraxium Documentation
+### Documentation
 
 - [Auraxium API Reference](https://auraxium.readthedocs.io/en/latest/)
 
