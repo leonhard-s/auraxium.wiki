@@ -1,4 +1,4 @@
-# <img src="https://github.com/leonhard-s/auraxium/blob/master/assets/icon_256.png" align="left" height="140"/>Auraxium Wiki
+# <img src="https://github.com/leonhard-s/auraxium/blob/master/assets/icon_256.png" align="left" height="140"/>Welcome to the Auraxium Wiki
 
 This Wiki hosts version-agnostic documentation related to the Auraxium project.
 
