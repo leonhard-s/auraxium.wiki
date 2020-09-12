@@ -1,6 +1,6 @@
 The following is a rewritten and updated version of the DBG documentation. It currently only covers the REST API, but strives to provide more detailed examples and tips for new developers.
 
-Please go get in touch via the repository issues for corrections, feedback or additional example queries or joins.
+Please do get in touch via the repository issues for corrections, feedback or additional example queries or joins.
 
 ## REST API Endpoint
 
