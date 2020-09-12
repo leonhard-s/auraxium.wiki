@@ -1,4 +1,4 @@
-<img src="https://github.com/leonhard-s/auraxium/blob/master/assets/icon_256.png" align="right" height="200"/>
+<img src="https://github.com/leonhard-s/auraxium/blob/master/assets/icon_256.png" align="right" height="140"/>
 
 This Wiki hosts version-agnostic documentation related to the Auraxium project.
 
