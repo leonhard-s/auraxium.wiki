@@ -58,8 +58,10 @@ If you come across any other error messages, please open an [issue](https://gith
 
 - Any form or redirection to missing APIs is a sign of the API undergoing maintenance. Examples:
 
-  - <http://www.station.sony.com/services/en/sorry.htm>
-  - <http://maintenance.station.sony.com>
+  - ~~<http://www.station.sony.com/services/en/sorry.htm>~~
+  - ~~<http://maintenance.station.sony.com>~~
+
+  > **Update 16 Sept. 2020:** These outdated links have been replaced with <http://www.daybreakgames.com/>. Any 302s now redirect here, and it is also no longer a sure sign of API maintenance. This page will be updated as I figure out the details.
 
 ## Service IDs
 
