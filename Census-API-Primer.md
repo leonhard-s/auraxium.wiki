@@ -34,13 +34,14 @@ The query verb decides the type of query to perform. Valid values are `get`, whi
 
 The request's namespace (aka. "game") tells the server which database to forward the query to. The following namespaces are currently published:
 
-| Namespace  | Game version                    |
-|------------|:--------------------------------|
-| `dcuo`     | DC Universe Online (PC and PS3) |
-| `eq2`      | EverQuest II                    |
-| `ps2`      | PlanetSide 2 (PC)               |
-| `ps2ps4us` | PlanetSide 2 (PS4) - US Server  |
-| `ps2ps4eu` | PlanetSide 2 (PS4) - EU Server  |
+| Namespace  | Game version                        |
+|------------|:------------------------------------|
+| `dcuo`     | DC Universe Online (PC and PS3)     |
+| `eq2`      | EverQuest II                        |
+| `global`   | Server status information, any game |
+| `ps2`      | PlanetSide 2 (PC)                   |
+| `ps2ps4us` | PlanetSide 2 (PS4) - US Server      |
+| `ps2ps4eu` | PlanetSide 2 (PS4) - EU Server      |
 
 **Note:** The deprecated legacy namespaces like `ps2:v1` seem to have been taken offline as of Jan 2019.
 
