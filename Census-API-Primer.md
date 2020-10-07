@@ -119,7 +119,7 @@ Sometimes you want to match by something other than an exact match. This can be 
 
 You may only use one search modifier per field/value pair, but you can re-use the same field to apply multiple requirements, which are then combined with a Boolean AND operator (i.e. all filter terms need to apply before an entry is matched).
 
-For example, this query will filter an outfit by members that are between battle rank 15 and 30:  
+For example, this query will filter for characters that are between battle rank 15 and 30:  
 <http://census.daybreakgames.com/get/ps2/character?battle_rank.value=]15&battle_rank.value=[30>
 
 ### Listing Available Fields
