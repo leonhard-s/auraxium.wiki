@@ -276,6 +276,31 @@ Joins generally behave much like regular queries, but there are some differences
 
   You can hide the child's "to" field in the join, though, since the join has already been processed by the time its response is generated.
 
+- It is not possible to create new nested sibling joins after you added a grandchild join.
+
+  In the example below, the presence of `Delta` breaks `Charlie` and all of its children or other siblings.
+
+  ```txt
+           Top-level Query
+                 |        
+           Alpha (Level 1)
+            |           \
+   Bravo (Level 2)   Charlie (Level 2, IGNORED) 
+            |            |
+   Delta (Level 3)   Epsilon (Level 3, IGNORED)
+  ```
+
+  Note that this issue only affects nested joins. A sibling of `Alpha` (i.e. another Level 1 join) would still work correctly as it is joined directly to a top-level query.
+
+  **Possible workarounds:**
+
+  - Removal of `Delta` would fix `Charlie`.
+  - The last sibling (`Charlie` in this case) could still have grandchildren as there are no more siblings after it.
+  - Eliminating the `Alpha` join by querying the table `Alpha` joined to also resolves this issue as `Bravo` and `Charlie` are no longer nested joins.
+  - It is possible to join the exact same table more than once. In this case, one could join `Alpha` once with its `Bravo` sub-tree, and once with its `Charlie` sub-tree. Inserting the two under the same key will merge the result payloads, including any joins.
+
+    If you pursue this workaround, be sure to hide all but the essential fields as any duplicates will be inserted as separate fields, named `<fieldname>_merged`, which could double your payload size.
+
 ### Example Joins
 
 - **Returning Weapon Data by Name:**  
