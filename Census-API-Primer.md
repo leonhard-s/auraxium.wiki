@@ -326,6 +326,8 @@ Joins generally behave much like regular queries, but there are some differences
   
   The join is however still able to target the correct response using a sufficiently nested `^on` key: `^on:Regions.Row.RowData.RegionId`.
 
+  > **Important:** The default field correlation logic that infers the field name to join with for joins like `item_to_weapon -> weapon` does not work when using nested keys. You must specify both the parent and child field name using the `^on:` and `^to:` keys.
+
 - **Returning Online Outfit Members:**  
   The `characters_online_status` collection does not allow filtering by the returned online status value. This makes it impossible to filter outfit member lists by their online status, for example.
 
