@@ -256,7 +256,7 @@ These two can also be nested and combined at will to create whatever structure y
 
 ### Parent and Child Field Names
 
-Joins are created by matching a field's value across two collections. By default, this matching is performed using any field that look like `<collection>_id`.
+Joins are created by matching a field's value across two collections. By default, this matching is performed using a `<collection>_id` field, if present.
 
 This means that joining `characters_online_status` to `character` works (since the parent collection's ID field, `character_id`, exists for both collections), while joining `character` to `outfit_member` fails because `outfit_member` does not have a field labelled `outfit_member_id`.
 
