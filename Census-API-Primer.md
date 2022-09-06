@@ -97,7 +97,7 @@ Here is a basic query, which returns the faction whose `faction_id` field has a 
 You can chain any number of field/value pairs together using the `&` operator. The following query only looks for items that are both knives (`item_category_id=2`) and specific to the TR (`faction_id=3`):  
 <https://census.daybreakgames.com/get/ps2/item?item_category_id=2&faction_id=3>
 
-You may also specify multiple values for a given field by comma-separating the available options. These are then combined with a Boolean OR operator. Note that when using this syntax, the server will return multiple values without requiring the user of `c:limit`:  
+You may also specify multiple values for a given field by comma-separating the available options. These are then combined with a Boolean OR operator. Note that when using this syntax, the server will return multiple values without requiring the use of `c:limit`:  
 <https://census.daybreakgames.com/get/ps2/world?world_id=10,13>
 
 Some collections have nested keys, like the `item` collection's `name` field, which is localized for different languages. These inner keys can be accessed using the dot (`.`) operator. Here is an example for querying an item by its English locale name:  
